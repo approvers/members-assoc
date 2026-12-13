@@ -11,8 +11,9 @@
         "check": "prettier --check \"src/**/*.{ts,tsx}\" && tsc -p ."
     },
     "dependencies": {
+        "@hono/cloudflare-workers": "^1.0.1",
         "@mikuroxina/mini-fn": "^7.0.0",
-        "hono": "^4.0.0",
+        "hono": "^5.0.0",
         "zod": "^4.0.0"
     },
     "devDependencies": {
