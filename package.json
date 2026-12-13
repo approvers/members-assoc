@@ -12,7 +12,7 @@
     },
     "dependencies": {
         "@mikuroxina/mini-fn": "^7.0.0",
-        "hono": "^4.0.0",
+        "hono": "^5.0.0",
         "zod": "^4.0.0"
     },
     "devDependencies": {
