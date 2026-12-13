@@ -185,6 +185,9 @@ importers:
 
   .:
     dependencies:
+      '@hono/cloudflare-workers':
+        specifier: ^1.0.1
+        version: 1.0.1(hono@5.0.1)
       '@mikuroxina/mini-fn':
         specifier: ^7.0.0
         version: 7.4.1
@@ -489,6 +492,12 @@ packages:
   '@eslint/plugin-kit@0.7.3':
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
+
+  '@hono/cloudflare-workers@1.0.1':
+    resolution: {integrity: sha512-mKhDaW1N6F0WEMMsQh2v6HKyeNtNkK1wzjiW2yKF53HGf5nCElLWsPYFWGQJYLS1mugSfY7VsFsLKOTANkR6xQ==}
+    engines: {node: '>=16.9.0'}
+    peerDependencies:
+      hono: '>=4.13.9 || ^5.0.0-0'
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -1926,6 +1935,10 @@ snapshots:
     dependencies:
       '@eslint/core': 1.2.1
       levn: 0.4.1
+
+  '@hono/cloudflare-workers@1.0.1(hono@5.0.1)':
+    dependencies:
+      hono: 5.0.1
 
   '@humanfs/core@0.19.2':
     dependencies:

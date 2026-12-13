@@ -1,7 +1,7 @@
 import manifest from "__STATIC_CONTENT_MANIFEST";
+import { serveStatic } from "@hono/cloudflare-workers";
 import { Result } from "@mikuroxina/mini-fn";
 import { Hono } from "hono";
-import { serveStatic } from "hono/cloudflare-workers";
 import { cors } from "hono/cors";
 
 import { newRepo, withDiscordRepository } from "./adaptors/discord.js";
