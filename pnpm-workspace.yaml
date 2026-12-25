@@ -2,3 +2,10 @@ allowBuilds:
   esbuild: true
   sharp: true
   workerd: true
+
+overrides:
+  "brace-expansion@1.1.15": "1.1.21"
+  "cross-spawn@7.0.6": "7.1.1"
+  "minimatch@11.0.9": "11.0.10"
+  "semver@6.3.1": "6.3.2"
+  "semver@7.8.5": "7.8.6"
